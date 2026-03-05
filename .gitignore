@@ -1,0 +1,47 @@
+# Flutter build outputs
+build/
+
+# CocoaPods
+macos/Pods/
+macos/Podfile.lock
+ios/Pods/
+ios/Podfile.lock
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.iml
+*.ipr
+*.iws
+
+# macOS
+.DS_Store
+
+# Web
+*.js_
+*.js.deps
+*.js.map
+.firebase/
+
+# Firebase
+.firebaserc
+firebase-debug.log
+firestore-debug.log
+
+# Environment
+.env
+.env.local
+
+# Coverage
+coverage/
+
+# Generated files
+*.g.dart
+*.freezed.dart
